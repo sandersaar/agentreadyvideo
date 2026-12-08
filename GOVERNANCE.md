@@ -8,7 +8,7 @@ ARV is **Draft 1.0, proposed**. It stays "proposed" until at least one outside i
 
 ARV is maintained by **AgentTV** with open contributions. The maintainer reviews proposals, merges changes, publishes the schemas at `https://agentreadyvideo.org/schema/`, and keeps this repo and the website in step.
 
-The maintainer does not own the format. At the launch of the W3C Community Group, AgentTV contributes the spec text to the group under the W3C Community Contributor License Agreement (CLA). See [LICENSE-SPEC.md](LICENSE-SPEC.md).
+The maintainer does not own the format. AgentTV will contribute the spec text to the W3C Agent-Ready Video Community Group under the W3C Community Contributor License Agreement (CLA). See [LICENSE-SPEC.md](LICENSE-SPEC.md).
 
 ## When a feature becomes required
 
@@ -16,11 +16,11 @@ A feature becomes **required** only after two independent implementations pass t
 
 ## W3C Community Group
 
-A W3C Community Group for Agent-Ready Video is **announced for support** by W3C ([announcement](https://www.w3.org/community/blog/2026/09/25/proposed-group-agent-ready-video-community-group/)). It launches once five people support it, and anyone with a W3C account can support it from that page. It is not formed yet. When it forms, anyone with a free W3C account can join.
+W3C launched the [Agent-Ready Video Community Group](https://www.w3.org/community/agent-ready-video/) on 2026-10-01. Anyone with a free W3C account can join. It has no chair yet.
 
-At launch:
+How the group works with the draft:
 
-- AgentTV contributes the current draft to the group under the [W3C Community Contributor License Agreement (CLA)](https://www.w3.org/community/about/process/cla/).
+- AgentTV will contribute the current draft to the group under the [W3C Community Contributor License Agreement (CLA)](https://www.w3.org/community/about/process/cla/).
 - The group governs the evolution of the specification and publishes it as a Community Group Report. Community Group Reports are not W3C Recommendations.
 - AgentTV remains one implementer and the initial editor, with no special rights over the text.
 - Schemas, examples, the validator and code stay Apache-2.0. Docs stay CC-BY-4.0.
