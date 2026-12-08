@@ -4,6 +4,7 @@ All notable changes to the ARV specification, schemas and examples.
 
 ## Unreleased
 
+- W3C launched the Agent-Ready Video Community Group on 2026-10-01: https://www.w3.org/community/agent-ready-video/. GOVERNANCE.md now says so. Editorial only: no normative text, schema or example changed.
 - Asset `language` is now defined as the main spoken language, a BCP 47 tag, and the same value as schema.org `inLanguage`. Added optional `caption_languages` for subtitle and caption tracks, the same list as schema.org `subtitleLanguage`. An agent that answers in another language SHOULD say which language the video is spoken in and whether captions in the user's language exist (sections 3.1 and 4.1). Both fields are optional, so existing 1.0 documents stay valid.
 - Added change signals. Asset `modified_at` (section 3.1). Catalog changes read with `since`, `until`, `after`, `next_after`, `next_since` and `removed`, its error codes, `410` for a dropped cursor and `404` for a catalog that goes away (section 3.7.1). HTTP validators (section 3.7.2). Sitemap `lastmod` and IndexNow removal rules (section 4.1). L1 change-signal checks (section 5). New example `catalog-changes.json`. All fields are optional, so existing 1.0 documents stay valid.
 - Added optional `idempotency_key` to `usage-request.schema.json` (section 3.5.1). A repeat of a recorded report by the same caller, for the same moment, action and key, within the origin's dedupe window, returns the original receipt and records no second use.
